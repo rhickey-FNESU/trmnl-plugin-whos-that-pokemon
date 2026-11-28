@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-11-28T10:51:11.795767",
+  "timestamp": "2026-11-28T18:33:07.236820",
   "pokemon_data": {
-    "id": "0846",
-    "name": "Arrokuda",
-    "types": "Water",
-    "species": "Rush Pok\u00e9mon",
-    "height": "0.5 m",
-    "weight": "1.0 kg",
-    "abilities": "Swift-Swim, Propeller-Tail",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/846.png"
+    "id": "0163",
+    "name": "Hoothoot",
+    "types": "Normal, Flying",
+    "species": "Owl Pok\u00e9mon",
+    "height": "0.7 m",
+    "weight": "21.2 kg",
+    "abilities": "Insomnia, Keen-Eye, Tinted-Lens",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/163.png"
   }
 }
