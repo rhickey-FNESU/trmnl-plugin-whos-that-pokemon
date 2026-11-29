@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-11-29T14:31:48.535143",
+  "timestamp": "2026-11-29T21:55:21.824669",
   "pokemon_data": {
-    "id": "0873",
-    "name": "Frosmoth",
-    "types": "Ice, Bug",
-    "species": "Frost Moth Pok\u00e9mon",
-    "height": "1.3 m",
-    "weight": "42.0 kg",
-    "abilities": "Shield-Dust, Ice-Scales",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/873.png"
+    "id": "0557",
+    "name": "Dwebble",
+    "types": "Bug, Rock",
+    "species": "Rock Inn Pok\u00e9mon",
+    "height": "0.3 m",
+    "weight": "14.5 kg",
+    "abilities": "Sturdy, Shell-Armor, Weak-Armor",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/557.png"
   }
 }
