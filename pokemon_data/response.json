@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-11-29T21:55:21.824669",
+  "timestamp": "2026-11-30T02:59:37.206166",
   "pokemon_data": {
-    "id": "0557",
-    "name": "Dwebble",
-    "types": "Bug, Rock",
-    "species": "Rock Inn Pok\u00e9mon",
-    "height": "0.3 m",
-    "weight": "14.5 kg",
-    "abilities": "Sturdy, Shell-Armor, Weak-Armor",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/557.png"
+    "id": "0383",
+    "name": "Groudon",
+    "types": "Ground",
+    "species": "Continent Pok\u00e9mon",
+    "height": "3.5 m",
+    "weight": "950.0 kg",
+    "abilities": "Drought",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/383.png"
   }
 }
