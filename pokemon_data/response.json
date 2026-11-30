@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-11-30T02:59:37.206166",
+  "timestamp": "2026-11-30T12:57:20.778437",
   "pokemon_data": {
-    "id": "0383",
-    "name": "Groudon",
-    "types": "Ground",
-    "species": "Continent Pok\u00e9mon",
-    "height": "3.5 m",
-    "weight": "950.0 kg",
-    "abilities": "Drought",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/383.png"
+    "id": "0123",
+    "name": "Scyther",
+    "types": "Bug, Flying",
+    "species": "Mantis Pok\u00e9mon",
+    "height": "1.5 m",
+    "weight": "56.0 kg",
+    "abilities": "Swarm, Technician, Steadfast",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/123.png"
   }
 }
