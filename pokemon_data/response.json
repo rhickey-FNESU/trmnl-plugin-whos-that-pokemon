@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-11-30T12:57:20.778437",
+  "timestamp": "2026-12-01T03:24:47.541729",
   "pokemon_data": {
-    "id": "0123",
-    "name": "Scyther",
-    "types": "Bug, Flying",
-    "species": "Mantis Pok\u00e9mon",
-    "height": "1.5 m",
-    "weight": "56.0 kg",
-    "abilities": "Swarm, Technician, Steadfast",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/123.png"
+    "id": "0751",
+    "name": "Dewpider",
+    "types": "Water, Bug",
+    "species": "Water Bubble Pok\u00e9mon",
+    "height": "0.3 m",
+    "weight": "4.0 kg",
+    "abilities": "Water-Bubble, Water-Absorb",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/751.png"
   }
 }
