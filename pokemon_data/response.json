@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-04T09:48:47.272196",
+  "timestamp": "2026-12-04T18:28:57.807366",
   "pokemon_data": {
-    "id": "0031",
-    "name": "Nidoqueen",
-    "types": "Poison, Ground",
-    "species": "Drill Pok\u00e9mon",
-    "height": "1.3 m",
-    "weight": "60.0 kg",
-    "abilities": "Poison-Point, Rivalry, Sheer-Force",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/31.png"
+    "id": "0310",
+    "name": "Manectric",
+    "types": "Electric",
+    "species": "Discharge Pok\u00e9mon",
+    "height": "1.5 m",
+    "weight": "40.2 kg",
+    "abilities": "Static, Lightning-Rod, Minus",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/310.png"
   }
 }
