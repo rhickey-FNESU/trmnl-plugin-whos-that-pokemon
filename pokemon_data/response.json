@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-05T17:42:13.044596",
+  "timestamp": "2026-12-05T23:27:33.314225",
   "pokemon_data": {
-    "id": "0326",
-    "name": "Grumpig",
-    "types": "Psychic",
-    "species": "Manipulate Pok\u00e9mon",
-    "height": "0.9 m",
-    "weight": "71.5 kg",
-    "abilities": "Thick-Fat, Own-Tempo, Gluttony",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/326.png"
+    "id": "0696",
+    "name": "Tyrunt",
+    "types": "Rock, Dragon",
+    "species": "Royal Heir Pok\u00e9mon",
+    "height": "0.8 m",
+    "weight": "26.0 kg",
+    "abilities": "Strong-Jaw, Sturdy",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/696.png"
   }
 }
