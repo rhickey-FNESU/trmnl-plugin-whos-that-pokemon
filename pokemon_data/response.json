@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-06T13:19:46.212425",
+  "timestamp": "2026-12-06T21:23:32.785666",
   "pokemon_data": {
-    "id": "0433",
-    "name": "Chingling",
-    "types": "Psychic",
-    "species": "Bell Pok\u00e9mon",
-    "height": "0.2 m",
-    "weight": "0.6 kg",
-    "abilities": "Levitate",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/433.png"
+    "id": "0664",
+    "name": "Scatterbug",
+    "types": "Bug",
+    "species": "Scatterdust Pok\u00e9mon",
+    "height": "0.3 m",
+    "weight": "2.5 kg",
+    "abilities": "Shield-Dust, Compound-Eyes, Friend-Guard",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/664.png"
   }
 }
