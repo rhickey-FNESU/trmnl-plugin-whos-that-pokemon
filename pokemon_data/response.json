@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-08T01:53:39.063929",
+  "timestamp": "2026-12-08T12:27:15.811676",
   "pokemon_data": {
-    "id": "0369",
-    "name": "Relicanth",
-    "types": "Water, Rock",
-    "species": "Longevity Pok\u00e9mon",
-    "height": "1.0 m",
-    "weight": "23.4 kg",
-    "abilities": "Swift-Swim, Rock-Head, Sturdy",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/369.png"
+    "id": "0382",
+    "name": "Kyogre",
+    "types": "Water",
+    "species": "Sea Basin Pok\u00e9mon",
+    "height": "4.5 m",
+    "weight": "352.0 kg",
+    "abilities": "Drizzle",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/382.png"
   }
 }
