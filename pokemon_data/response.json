@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-09T07:55:08.833387",
+  "timestamp": "2026-12-09T22:48:41.463438",
   "pokemon_data": {
-    "id": "0232",
-    "name": "Donphan",
-    "types": "Ground",
-    "species": "Armor Pok\u00e9mon",
+    "id": "0005",
+    "name": "Charmeleon",
+    "types": "Fire",
+    "species": "Flame Pok\u00e9mon",
     "height": "1.1 m",
-    "weight": "120.0 kg",
-    "abilities": "Sturdy, Sand-Veil",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/232.png"
+    "weight": "19.0 kg",
+    "abilities": "Blaze, Solar-Power",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/5.png"
   }
 }
