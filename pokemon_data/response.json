@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-09T22:48:41.463438",
+  "timestamp": "2026-12-10T10:53:37.664596",
   "pokemon_data": {
-    "id": "0005",
-    "name": "Charmeleon",
-    "types": "Fire",
-    "species": "Flame Pok\u00e9mon",
-    "height": "1.1 m",
-    "weight": "19.0 kg",
-    "abilities": "Blaze, Solar-Power",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/5.png"
+    "id": "0485",
+    "name": "Heatran",
+    "types": "Fire, Steel",
+    "species": "Lava Dome Pok\u00e9mon",
+    "height": "1.7 m",
+    "weight": "430.0 kg",
+    "abilities": "Flash-Fire, Flame-Body",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/485.png"
   }
 }
