@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-11T20:19:29.769490",
+  "timestamp": "2026-12-12T10:37:58.382703",
   "pokemon_data": {
-    "id": "0974",
-    "name": "Cetoddle",
-    "types": "Ice",
-    "species": "Terra Whale Pok\u00e9mon",
-    "height": "1.2 m",
-    "weight": "45.0 kg",
-    "abilities": "Thick-Fat, Snow-Cloak, Sheer-Force",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/974.png"
+    "id": "0611",
+    "name": "Fraxure",
+    "types": "Dragon",
+    "species": "Axe Jaw Pok\u00e9mon",
+    "height": "1.0 m",
+    "weight": "36.0 kg",
+    "abilities": "Rivalry, Mold-Breaker, Unnerve",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/611.png"
   }
 }
