@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-14T06:34:14.377030",
+  "timestamp": "2026-12-15T02:39:10.313637",
   "pokemon_data": {
-    "id": "0364",
-    "name": "Sealeo",
-    "types": "Ice, Water",
-    "species": "Ball Roll Pok\u00e9mon",
-    "height": "1.1 m",
-    "weight": "87.6 kg",
-    "abilities": "Thick-Fat, Ice-Body, Oblivious",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/364.png"
+    "id": "0999",
+    "name": "Gimmighoul",
+    "types": "Ghost",
+    "species": "Coin Chest Pok\u00e9mon",
+    "height": "0.3 m",
+    "weight": "5.0 kg",
+    "abilities": "Rattled",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/999.png"
   }
 }
