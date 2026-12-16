@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-15T22:06:25.621345",
+  "timestamp": "2026-12-16T09:48:35.670608",
   "pokemon_data": {
-    "id": "0460",
-    "name": "Abomasnow",
-    "types": "Grass, Ice",
-    "species": "Frost Tree Pok\u00e9mon",
-    "height": "2.2 m",
-    "weight": "135.5 kg",
-    "abilities": "Snow-Warning, Soundproof",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/460.png"
+    "id": "0092",
+    "name": "Gastly",
+    "types": "Ghost, Poison",
+    "species": "Gas Pok\u00e9mon",
+    "height": "1.3 m",
+    "weight": "0.1 kg",
+    "abilities": "Levitate",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/92.png"
   }
 }
