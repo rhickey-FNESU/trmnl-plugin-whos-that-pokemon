@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-17T19:09:49.714158",
+  "timestamp": "2026-12-17T22:45:55.951054",
   "pokemon_data": {
-    "id": "0144",
-    "name": "Articuno",
-    "types": "Ice, Flying",
-    "species": "Freeze Pok\u00e9mon",
-    "height": "1.7 m",
-    "weight": "55.4 kg",
-    "abilities": "Pressure, Snow-Cloak",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/144.png"
+    "id": "0208",
+    "name": "Steelix",
+    "types": "Steel, Ground",
+    "species": "Iron Snake Pok\u00e9mon",
+    "height": "9.2 m",
+    "weight": "400.0 kg",
+    "abilities": "Rock-Head, Sturdy, Sheer-Force",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/208.png"
   }
 }
