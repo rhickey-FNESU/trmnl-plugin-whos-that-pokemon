@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-17T07:11:27.901030",
+  "timestamp": "2026-12-17T14:17:07.500594",
   "pokemon_data": {
-    "id": "0760",
-    "name": "Bewear",
-    "types": "Normal, Fighting",
-    "species": "Strong Arm Pok\u00e9mon",
-    "height": "2.1 m",
-    "weight": "135.0 kg",
-    "abilities": "Fluffy, Klutz, Unnerve",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/760.png"
+    "id": "0955",
+    "name": "Flittle",
+    "types": "Psychic",
+    "species": "Frill Pok\u00e9mon",
+    "height": "0.2 m",
+    "weight": "1.5 kg",
+    "abilities": "Anticipation, Frisk, Speed-Boost",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/955.png"
   }
 }
