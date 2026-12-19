@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-18T22:30:30.014182",
+  "timestamp": "2026-12-19T01:39:41.359001",
   "pokemon_data": {
-    "id": "0225",
-    "name": "Delibird",
-    "types": "Ice, Flying",
-    "species": "Delivery Pok\u00e9mon",
-    "height": "0.9 m",
-    "weight": "16.0 kg",
-    "abilities": "Vital-Spirit, Hustle, Insomnia",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/225.png"
+    "id": "0892",
+    "name": "Urshifu-Single-Strike",
+    "types": "Fighting, Dark",
+    "species": "Wushu Pok\u00e9mon",
+    "height": "1.9 m",
+    "weight": "105.0 kg",
+    "abilities": "Unseen-Fist",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/892.png"
   }
 }
