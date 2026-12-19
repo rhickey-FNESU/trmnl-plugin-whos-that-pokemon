@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-19T20:23:02.148249",
+  "timestamp": "2026-12-19T23:13:11.162527",
   "pokemon_data": {
-    "id": "0222",
-    "name": "Corsola",
-    "types": "Water, Rock",
-    "species": "Coral Pok\u00e9mon",
-    "height": "0.6 m",
+    "id": "0659",
+    "name": "Bunnelby",
+    "types": "Normal",
+    "species": "Digging Pok\u00e9mon",
+    "height": "0.4 m",
     "weight": "5.0 kg",
-    "abilities": "Hustle, Natural-Cure, Regenerator",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/222.png"
+    "abilities": "Pickup, Cheek-Pouch, Huge-Power",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/659.png"
   }
 }
