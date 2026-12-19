@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-19T06:56:18.202467",
+  "timestamp": "2026-12-19T12:51:50.303852",
   "pokemon_data": {
-    "id": "0972",
-    "name": "Houndstone",
-    "types": "Ghost",
-    "species": "Ghost Dog Pok\u00e9mon",
-    "height": "2.0 m",
-    "weight": "15.0 kg",
-    "abilities": "Sand-Rush, Fluffy",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/972.png"
+    "id": "0390",
+    "name": "Chimchar",
+    "types": "Fire",
+    "species": "Chimp Pok\u00e9mon",
+    "height": "0.5 m",
+    "weight": "6.2 kg",
+    "abilities": "Blaze, Iron-Fist",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/390.png"
   }
 }
