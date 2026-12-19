@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-19T12:51:50.303852",
+  "timestamp": "2026-12-19T17:22:39.144126",
   "pokemon_data": {
-    "id": "0390",
-    "name": "Chimchar",
-    "types": "Fire",
-    "species": "Chimp Pok\u00e9mon",
-    "height": "0.5 m",
-    "weight": "6.2 kg",
-    "abilities": "Blaze, Iron-Fist",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/390.png"
+    "id": "0049",
+    "name": "Venomoth",
+    "types": "Bug, Poison",
+    "species": "Poison Moth Pok\u00e9mon",
+    "height": "1.5 m",
+    "weight": "12.5 kg",
+    "abilities": "Shield-Dust, Tinted-Lens, Wonder-Skin",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/49.png"
   }
 }
