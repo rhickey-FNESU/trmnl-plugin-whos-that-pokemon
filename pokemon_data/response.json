@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-20T01:53:44.522448",
+  "timestamp": "2026-12-20T07:12:45.543603",
   "pokemon_data": {
-    "id": "0605",
-    "name": "Elgyem",
-    "types": "Psychic",
-    "species": "Cerebral Pok\u00e9mon",
-    "height": "0.5 m",
-    "weight": "9.0 kg",
-    "abilities": "Telepathy, Synchronize, Analytic",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/605.png"
+    "id": "0701",
+    "name": "Hawlucha",
+    "types": "Fighting, Flying",
+    "species": "Wrestling Pok\u00e9mon",
+    "height": "0.8 m",
+    "weight": "21.5 kg",
+    "abilities": "Limber, Unburden, Mold-Breaker",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/701.png"
   }
 }
