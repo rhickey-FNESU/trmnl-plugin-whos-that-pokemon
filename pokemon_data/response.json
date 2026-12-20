@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-20T07:12:45.543603",
+  "timestamp": "2026-12-20T13:15:11.051669",
   "pokemon_data": {
-    "id": "0701",
-    "name": "Hawlucha",
-    "types": "Fighting, Flying",
-    "species": "Wrestling Pok\u00e9mon",
-    "height": "0.8 m",
-    "weight": "21.5 kg",
-    "abilities": "Limber, Unburden, Mold-Breaker",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/701.png"
+    "id": "0322",
+    "name": "Numel",
+    "types": "Fire, Ground",
+    "species": "Numb Pok\u00e9mon",
+    "height": "0.7 m",
+    "weight": "24.0 kg",
+    "abilities": "Oblivious, Simple, Own-Tempo",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/322.png"
   }
 }
