@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-20T13:15:11.051669",
+  "timestamp": "2026-12-20T17:46:09.607656",
   "pokemon_data": {
-    "id": "0322",
-    "name": "Numel",
-    "types": "Fire, Ground",
-    "species": "Numb Pok\u00e9mon",
-    "height": "0.7 m",
-    "weight": "24.0 kg",
-    "abilities": "Oblivious, Simple, Own-Tempo",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/322.png"
+    "id": "0340",
+    "name": "Whiscash",
+    "types": "Water, Ground",
+    "species": "Whiskers Pok\u00e9mon",
+    "height": "0.9 m",
+    "weight": "23.6 kg",
+    "abilities": "Oblivious, Anticipation, Hydration",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/340.png"
   }
 }
