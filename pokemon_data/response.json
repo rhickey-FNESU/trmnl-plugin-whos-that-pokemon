@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-24T20:13:19.946674",
+  "timestamp": "2026-12-25T00:12:33.930400",
   "pokemon_data": {
-    "id": "0099",
-    "name": "Kingler",
-    "types": "Water",
-    "species": "Pincer Pok\u00e9mon",
-    "height": "1.3 m",
-    "weight": "60.0 kg",
-    "abilities": "Hyper-Cutter, Shell-Armor, Sheer-Force",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/99.png"
+    "id": "0598",
+    "name": "Ferrothorn",
+    "types": "Grass, Steel",
+    "species": "Thorn Pod Pok\u00e9mon",
+    "height": "1.0 m",
+    "weight": "110.0 kg",
+    "abilities": "Iron-Barbs, Anticipation",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/598.png"
   }
 }
