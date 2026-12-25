@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-25T05:53:40.460522",
+  "timestamp": "2026-12-25T12:42:29.934325",
   "pokemon_data": {
-    "id": "0201",
-    "name": "Unown",
-    "types": "Psychic",
-    "species": "Symbol Pok\u00e9mon",
-    "height": "0.5 m",
-    "weight": "5.0 kg",
-    "abilities": "Levitate",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/201.png"
+    "id": "0323",
+    "name": "Camerupt",
+    "types": "Fire, Ground",
+    "species": "Eruption Pok\u00e9mon",
+    "height": "1.9 m",
+    "weight": "220.0 kg",
+    "abilities": "Magma-Armor, Solid-Rock, Anger-Point",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/323.png"
   }
 }
