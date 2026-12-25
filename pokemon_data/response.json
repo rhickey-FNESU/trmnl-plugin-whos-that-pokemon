@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-25T19:00:09.196877",
+  "timestamp": "2026-12-25T23:19:05.859946",
   "pokemon_data": {
-    "id": "0744",
-    "name": "Rockruff",
+    "id": "0837",
+    "name": "Rolycoly",
     "types": "Rock",
-    "species": "Puppy Pok\u00e9mon",
-    "height": "0.5 m",
-    "weight": "9.2 kg",
-    "abilities": "Keen-Eye, Vital-Spirit, Steadfast",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/744.png"
+    "species": "Coal Pok\u00e9mon",
+    "height": "0.3 m",
+    "weight": "12.0 kg",
+    "abilities": "Steam-Engine, Heatproof, Flash-Fire",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/837.png"
   }
 }
