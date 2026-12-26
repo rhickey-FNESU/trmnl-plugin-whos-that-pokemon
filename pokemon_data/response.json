@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-26T09:47:21.488079",
+  "timestamp": "2026-12-26T15:56:47.185615",
   "pokemon_data": {
-    "id": "0654",
-    "name": "Braixen",
-    "types": "Fire",
-    "species": "Fox Pok\u00e9mon",
-    "height": "1.0 m",
-    "weight": "14.5 kg",
-    "abilities": "Blaze, Magician",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/654.png"
+    "id": "0744",
+    "name": "Rockruff",
+    "types": "Rock",
+    "species": "Puppy Pok\u00e9mon",
+    "height": "0.5 m",
+    "weight": "9.2 kg",
+    "abilities": "Keen-Eye, Vital-Spirit, Steadfast",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/744.png"
   }
 }
