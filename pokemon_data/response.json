@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-27T16:08:51.874834",
+  "timestamp": "2026-12-27T20:36:54.094054",
   "pokemon_data": {
-    "id": "0459",
-    "name": "Snover",
-    "types": "Grass, Ice",
-    "species": "Frost Tree Pok\u00e9mon",
-    "height": "1.0 m",
-    "weight": "50.5 kg",
-    "abilities": "Snow-Warning, Soundproof",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/459.png"
+    "id": "0644",
+    "name": "Zekrom",
+    "types": "Dragon, Electric",
+    "species": "Deep Black Pok\u00e9mon",
+    "height": "2.9 m",
+    "weight": "345.0 kg",
+    "abilities": "Teravolt",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/644.png"
   }
 }
