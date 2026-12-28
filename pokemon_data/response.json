@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-28T06:24:52.062591",
+  "timestamp": "2026-12-28T17:00:14.661264",
   "pokemon_data": {
-    "id": "0926",
-    "name": "Fidough",
-    "types": "Fairy",
-    "species": "Puppy Pok\u00e9mon",
-    "height": "0.3 m",
-    "weight": "10.9 kg",
-    "abilities": "Own-Tempo, Klutz",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/926.png"
+    "id": "0908",
+    "name": "Meowscarada",
+    "types": "Grass, Dark",
+    "species": "Magician Pok\u00e9mon",
+    "height": "1.5 m",
+    "weight": "31.2 kg",
+    "abilities": "Overgrow, Protean",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/908.png"
   }
 }
