@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-28T00:14:00.215916",
+  "timestamp": "2026-12-28T06:24:52.062591",
   "pokemon_data": {
-    "id": "0688",
-    "name": "Binacle",
-    "types": "Rock, Water",
-    "species": "Two-Handed Pok\u00e9mon",
-    "height": "0.5 m",
-    "weight": "31.0 kg",
-    "abilities": "Tough-Claws, Sniper, Pickpocket",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/688.png"
+    "id": "0926",
+    "name": "Fidough",
+    "types": "Fairy",
+    "species": "Puppy Pok\u00e9mon",
+    "height": "0.3 m",
+    "weight": "10.9 kg",
+    "abilities": "Own-Tempo, Klutz",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/926.png"
   }
 }
