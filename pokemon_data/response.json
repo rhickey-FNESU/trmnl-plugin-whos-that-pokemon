@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-27T20:36:54.094054",
+  "timestamp": "2026-12-28T00:14:00.215916",
   "pokemon_data": {
-    "id": "0644",
-    "name": "Zekrom",
-    "types": "Dragon, Electric",
-    "species": "Deep Black Pok\u00e9mon",
-    "height": "2.9 m",
-    "weight": "345.0 kg",
-    "abilities": "Teravolt",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/644.png"
+    "id": "0688",
+    "name": "Binacle",
+    "types": "Rock, Water",
+    "species": "Two-Handed Pok\u00e9mon",
+    "height": "0.5 m",
+    "weight": "31.0 kg",
+    "abilities": "Tough-Claws, Sniper, Pickpocket",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/688.png"
   }
 }
