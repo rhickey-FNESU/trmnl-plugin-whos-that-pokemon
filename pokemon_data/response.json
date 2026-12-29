@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-29T00:51:50.471848",
+  "timestamp": "2026-12-29T07:46:11.531898",
   "pokemon_data": {
-    "id": "0242",
-    "name": "Blissey",
-    "types": "Normal",
-    "species": "Happiness Pok\u00e9mon",
-    "height": "1.5 m",
-    "weight": "46.8 kg",
-    "abilities": "Natural-Cure, Serene-Grace, Healer",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/242.png"
+    "id": "0926",
+    "name": "Fidough",
+    "types": "Fairy",
+    "species": "Puppy Pok\u00e9mon",
+    "height": "0.3 m",
+    "weight": "10.9 kg",
+    "abilities": "Own-Tempo, Klutz",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/926.png"
   }
 }
