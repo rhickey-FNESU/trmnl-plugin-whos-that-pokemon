@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-29T16:01:29.319227",
+  "timestamp": "2026-12-29T22:11:36.063970",
   "pokemon_data": {
-    "id": "1019",
-    "name": "Hydrapple",
-    "types": "Grass, Dragon",
-    "species": "Apple Hydra Pok\u00e9mon",
-    "height": "1.8 m",
-    "weight": "93.0 kg",
-    "abilities": "Supersweet-Syrup, Regenerator, Sticky-Hold",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1019.png"
+    "id": "0483",
+    "name": "Dialga",
+    "types": "Steel, Dragon",
+    "species": "Temporal Pok\u00e9mon",
+    "height": "5.4 m",
+    "weight": "683.0 kg",
+    "abilities": "Pressure, Telepathy",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/483.png"
   }
 }
