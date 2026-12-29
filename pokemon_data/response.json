@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-28T17:00:14.661264",
+  "timestamp": "2026-12-29T00:51:50.471848",
   "pokemon_data": {
-    "id": "0908",
-    "name": "Meowscarada",
-    "types": "Grass, Dark",
-    "species": "Magician Pok\u00e9mon",
+    "id": "0242",
+    "name": "Blissey",
+    "types": "Normal",
+    "species": "Happiness Pok\u00e9mon",
     "height": "1.5 m",
-    "weight": "31.2 kg",
-    "abilities": "Overgrow, Protean",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/908.png"
+    "weight": "46.8 kg",
+    "abilities": "Natural-Cure, Serene-Grace, Healer",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/242.png"
   }
 }
