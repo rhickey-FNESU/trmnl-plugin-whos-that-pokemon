@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-30T17:21:06.145963",
+  "timestamp": "2026-12-30T22:50:20.777276",
   "pokemon_data": {
-    "id": "0971",
-    "name": "Greavard",
-    "types": "Ghost",
-    "species": "Ghost Dog Pok\u00e9mon",
-    "height": "0.6 m",
-    "weight": "35.0 kg",
-    "abilities": "Pickup, Fluffy",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/971.png"
+    "id": "0065",
+    "name": "Alakazam",
+    "types": "Psychic",
+    "species": "Psi Pok\u00e9mon",
+    "height": "1.5 m",
+    "weight": "48.0 kg",
+    "abilities": "Synchronize, Inner-Focus, Magic-Guard",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/65.png"
   }
 }
