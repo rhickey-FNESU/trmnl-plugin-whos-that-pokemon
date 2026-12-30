@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-30T02:39:45.361156",
+  "timestamp": "2026-12-30T09:51:44.914764",
   "pokemon_data": {
-    "id": "0208",
-    "name": "Steelix",
-    "types": "Steel, Ground",
-    "species": "Iron Snake Pok\u00e9mon",
-    "height": "9.2 m",
-    "weight": "400.0 kg",
-    "abilities": "Rock-Head, Sturdy, Sheer-Force",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/208.png"
+    "id": "0189",
+    "name": "Jumpluff",
+    "types": "Grass, Flying",
+    "species": "Cottonweed Pok\u00e9mon",
+    "height": "0.8 m",
+    "weight": "3.0 kg",
+    "abilities": "Chlorophyll, Leaf-Guard, Infiltrator",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/189.png"
   }
 }
