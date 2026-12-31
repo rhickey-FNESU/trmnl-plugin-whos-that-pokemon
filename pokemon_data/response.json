@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-31T03:11:52.020034",
+  "timestamp": "2026-12-31T10:41:41.893883",
   "pokemon_data": {
-    "id": "0624",
-    "name": "Pawniard",
-    "types": "Dark, Steel",
-    "species": "Sharp Blade Pok\u00e9mon",
-    "height": "0.5 m",
-    "weight": "10.2 kg",
-    "abilities": "Defiant, Inner-Focus, Pressure",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/624.png"
+    "id": "0923",
+    "name": "Pawmot",
+    "types": "Electric, Fighting",
+    "species": "Hands-On Pok\u00e9mon",
+    "height": "0.9 m",
+    "weight": "41.0 kg",
+    "abilities": "Volt-Absorb, Natural-Cure, Iron-Fist",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/923.png"
   }
 }
