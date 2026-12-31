@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-30T22:50:20.777276",
+  "timestamp": "2026-12-31T03:11:52.020034",
   "pokemon_data": {
-    "id": "0065",
-    "name": "Alakazam",
-    "types": "Psychic",
-    "species": "Psi Pok\u00e9mon",
-    "height": "1.5 m",
-    "weight": "48.0 kg",
-    "abilities": "Synchronize, Inner-Focus, Magic-Guard",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/65.png"
+    "id": "0624",
+    "name": "Pawniard",
+    "types": "Dark, Steel",
+    "species": "Sharp Blade Pok\u00e9mon",
+    "height": "0.5 m",
+    "weight": "10.2 kg",
+    "abilities": "Defiant, Inner-Focus, Pressure",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/624.png"
   }
 }
