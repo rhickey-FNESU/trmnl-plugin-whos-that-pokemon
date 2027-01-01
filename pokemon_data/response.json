@@ -1,13 +1,13 @@
 {
-  "timestamp": "2027-01-01T11:54:58.681304",
+  "timestamp": "2027-01-01T19:07:18.737929",
   "pokemon_data": {
-    "id": "0727",
-    "name": "Incineroar",
-    "types": "Fire, Dark",
-    "species": "Heel Pok\u00e9mon",
-    "height": "1.8 m",
-    "weight": "83.0 kg",
-    "abilities": "Blaze, Intimidate",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/727.png"
+    "id": "0329",
+    "name": "Vibrava",
+    "types": "Ground, Dragon",
+    "species": "Vibration Pok\u00e9mon",
+    "height": "1.1 m",
+    "weight": "15.3 kg",
+    "abilities": "Levitate",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/329.png"
   }
 }
