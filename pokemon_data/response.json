@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-31T23:28:57.896714",
+  "timestamp": "2027-01-01T03:54:39.629483",
   "pokemon_data": {
-    "id": "0768",
-    "name": "Golisopod",
-    "types": "Bug, Water",
-    "species": "Hard Scale Pok\u00e9mon",
-    "height": "2.0 m",
-    "weight": "108.0 kg",
-    "abilities": "Emergency-Exit",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/768.png"
+    "id": "0225",
+    "name": "Delibird",
+    "types": "Ice, Flying",
+    "species": "Delivery Pok\u00e9mon",
+    "height": "0.9 m",
+    "weight": "16.0 kg",
+    "abilities": "Vital-Spirit, Hustle, Insomnia",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/225.png"
   }
 }
