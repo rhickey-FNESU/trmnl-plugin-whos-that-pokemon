@@ -1,13 +1,13 @@
 {
-  "timestamp": "2027-01-01T19:07:18.737929",
+  "timestamp": "2027-01-02T00:38:46.730704",
   "pokemon_data": {
-    "id": "0329",
-    "name": "Vibrava",
-    "types": "Ground, Dragon",
-    "species": "Vibration Pok\u00e9mon",
-    "height": "1.1 m",
-    "weight": "15.3 kg",
-    "abilities": "Levitate",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/329.png"
+    "id": "0129",
+    "name": "Magikarp",
+    "types": "Water",
+    "species": "Fish Pok\u00e9mon",
+    "height": "0.9 m",
+    "weight": "10.0 kg",
+    "abilities": "Swift-Swim, Rattled",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/129.png"
   }
 }
