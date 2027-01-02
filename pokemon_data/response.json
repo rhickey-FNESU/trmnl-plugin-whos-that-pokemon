@@ -1,13 +1,13 @@
 {
-  "timestamp": "2027-01-02T07:04:29.550471",
+  "timestamp": "2027-01-02T14:24:58.660181",
   "pokemon_data": {
-    "id": "0777",
-    "name": "Togedemaru",
-    "types": "Electric, Steel",
-    "species": "Roly-Poly Pok\u00e9mon",
-    "height": "0.3 m",
-    "weight": "3.3 kg",
-    "abilities": "Iron-Barbs, Lightning-Rod, Sturdy",
-    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/777.png"
+    "id": "0399",
+    "name": "Bidoof",
+    "types": "Normal",
+    "species": "Plump Mouse Pok\u00e9mon",
+    "height": "0.5 m",
+    "weight": "20.0 kg",
+    "abilities": "Simple, Unaware, Moody",
+    "artwork": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/399.png"
   }
 }
